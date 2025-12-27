@@ -1,37 +1,31 @@
-### **Titulo do website:** Minimalist Habit Tracker
+# Minimalist Habit Tracker
 
-<br>
+A modern, highly interactive, and minimalist habit tracking application designed to help users build and maintain positive habits through a clean and distraction-free interface. Built with a focus on performance, aesthetics, and user experience.
 
-### **Descrição do website:** Track and build better habits effortlessly with the Minimalist Habit Tracker — simple, clean, and powerful habit tracking for your daily routine.
+## Overview
 
-<br>
+This project rebuilds the core concept of habit tracking with a cutting-edge technological stack. It moves away from legacy implementation to a robust, component-based architecture that ensures scalability and maintainability while delivering a premium user feel.
 
-# Requisitos
+## Tech Stack
 
-1. Converter objecto javascript para json e vice versa - ✅ ( scripts.js - addHabit() —> JSON.stringify(habitData) (JS → JSON), fetchHabits() e editHabit() —> .json() (JSON → JS) )
+- **Core**: React 18, Vite
+- **Styling**: Tailwind CSS (Utility-first architecture)
+- **Animations**: Framer Motion (Declarative animations)
+- **Icons**: Lucide React
+- **State Management**: React Hooks + LocalStorage Persistence
 
-2. Guardar e ler informação da local storage - ✅ ( scripts.js -  window.onload, toggleTheme(), showApp() )
+## Key Features
 
-3. Inserir informação através de formulário e mostrar informação após submeter - ✅ ( scripts.js - addHabit, renderHabits )
+- **Modern Minimalist Design**: A dark-themed, sleek interface that prioritizes content and reduces cognitive load.
+- **Micro-Interactions**: Smooth entrance, exit, and completion animations powered by Framer Motion.
+- **Persistence**: Habits and streak data are automatically saved to local storage, ensuring data is never lost between sessions.
+- **Responsive Layout**: Fully optimized for mobile devices, ensuring a seamless experience on phones and tablets.
+- **Progress Tracking**: Visual progress indicators to provide immediate feedback on daily goals.
 
-4. Fazer fetch de uma api e mostrar resultados no ecrã - ✅ ( scripts.js - fetchHabits, renderHabits )
+## Design Philosophy
 
-5. Através de um input, inserir um termo de procura e apresentar resultados de uma API pública - ✅ ( playground.js - fetchQuote, renderQuote )
+The design follows a "less is more" approach. By using a monochromatic base with vibrant gradient accents for interactions, the application guides user attention naturally to key actions (adding habits, marking completion). The use of glassmorphism and subtle glows adds depth without clutter.
 
-6. Implementar pelo menos 2 apis nativas de javascript, por exemplo geolocation e clipboard - ✅ ( scripts.js - DateTime)
+---
 
-7. Desenhar 2 formas básicas no canvas api - ✅ ( playground.js, playground.html ) 
-
-8. Implementar um component de web components - ✅ ( web-components.js )
-
-9. Utilizar uma biblioteca externa, por exemplo, caroussel - ✅ ( index.html, sweetalerts )
-
-10. Gerar report do Lighthouse e colocar screenshot no repositório do projeto. Ter pelo menos 90 de score em 2 das 4 métricas - ✅ ( lighthouse.pdf )
-
-11. Pelo menos 1 exemplo de cada CRUD operation - ✅ ( scripts.js - addHabit(), fetchHabits(), editHabit(), deleteHabit() )
-
-## Bonus
-
-Implementação dos requisitos ao contexto do projeto em si ✅
-
-Apresentar projeto no portfolio desenvolvido em Web Pages - ✅ ( https://lucas-syss.github.io/web_pages-portfolio/ )
+*Deployed automatically via GitHub Actions/Pages.*
